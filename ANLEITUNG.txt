@@ -1,0 +1,24 @@
+SO WIRD DARAUS EINE MOD (kostenlos, ohne Programme zu installieren)
+
+1. Zip entpacken. Es entsteht der Ordner "z4cosmetics".
+2. Auf https://github.com ein kostenloses Konto anlegen.
+3. Oben rechts "+" -> "New repository" -> Name z4cosmetics -> "Create repository".
+4. Auf der neuen Seite "uploading an existing file" anklicken.
+   Den INHALT des Ordners z4cosmetics hineinziehen (den Ordner "src" und alle Dateien),
+   dann "Commit changes".
+5. "Add file" -> "Create new file". Als Dateiname genau eintippen:
+       .github/workflows/build.yml
+   Den kompletten Inhalt der Datei build.yml (mit Editor öffnen) hineinkopieren,
+   dann "Commit changes".
+6. Oben auf "Actions". Der Build startet von selbst und dauert ein paar Minuten.
+7. Grüner Haken: Lauf anklicken, unten bei "Artifacts" auf "z4cosmetics" klicken.
+   In der heruntergeladenen Zip liegt z4cosmetics-1.0.0.jar.
+   Rotes X: Lauf anklicken, "build" öffnen, die Fehlermeldung kopieren und mir schicken.
+
+INSTALLIEREN
+1. Fabric Loader für 1.21.11 (Version 0.18.1 oder neuer): https://fabricmc.net/use/
+2. Fabric API für 1.21.11: https://modrinth.com/mod/fabric-api
+3. Beide Jars (Fabric API und z4cosmetics) in den mods-Ordner legen.
+   Windows: Windows-Taste + R, dann %appdata%\.minecraft\mods
+4. Spiel mit dem Fabric-Profil starten. F12 öffnet das Menü.
+   (Laptop: eventuell Fn + F12. Taste änderbar unter Optionen -> Steuerung.)

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "z4cosmetics",
+  "version": "1.2.0",
+  "name": "Z4 Cosmetics",
+  "description": "Flügel, Cape und Schild mit Menü (F12)",
+  "environment": "client",
+  "entrypoints": { "client": ["de.z4.cosmetics.Z4Client"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
